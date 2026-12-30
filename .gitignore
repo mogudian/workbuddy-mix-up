@@ -1,0 +1,21 @@
+# Local Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+
+# Local input images and generated results
+output/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.heic
+*.avif
+*.gif
+*.bmp
+*.tif
+*.tiff
